@@ -1,0 +1,103 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f38cd6, #a6c1ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 380px;
+  backdrop-filter: blur(12px);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #8e44ad;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.flashcard {
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7); 
+  color: #4a4a4a;
+  border: none;
+  padding: 50px 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: transform 0.4s ease, box-shadow 0.4s, background 0.4s;
+}
+
+.flashcard:hover {
+  transform: scale(1.07);
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb); 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-size: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 85%;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .flashcard {
+    font-size: 18px;
+    padding: 35px 15px;
+  }
+
+  button {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 20px;
+  }
+
+  .flashcard {
+    font-size: 16px;
+    padding: 28px 12px;
+  }
+
+  button {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+}
